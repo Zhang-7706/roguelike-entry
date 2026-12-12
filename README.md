@@ -1,7 +1,11 @@
 # EMBERFALL — The Ashen Descent
 
+[![make.fun bounty](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Zhang-7706/roguelike-entry/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Zhang-7706/roguelike-entry/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+
 An original roguelike deckbuilder game built for the make.fun
-"best roguelike deckbuilder game" bounty. Pure static files, no build
+"best roguelike deckbuilder game" bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600 Pure static files, no build
 step, no network: open `game/index.html` in desktop Chrome (or serve
 `game/` with any static HTTP server) and play with keyboard and mouse.
 
